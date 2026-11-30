@@ -1,0 +1,23 @@
+# Database Assignment 3 — Query, Change & Tune Data (`LmsTrainingLab`)
+
+All deliverables are located in the repository root:
+
+- [Written Explanations & Analysis (Tasks 1–13)](../../NOTES.md)
+- [SQL Scripts (`sql/`)](../../sql)
+  - [Task 01 — Finance Meeting](../../sql/01_finance_meeting.sql)
+  - [Task 02 — New Department](../../sql/02_new_department.sql)
+  - [Task 03 — Invoice Numbers](../../sql/03_invoice_numbers.sql)
+  - [Task 04 — Summer Timetable](../../sql/04_summer_timetable.sql)
+  - [Task 05 — Management Reports](../../sql/05_management_reports.sql)
+  - [Task 06 — Reading the Plan](../../sql/06_reading_the_plan.sql)
+  - [Task 07 — Make It Faster](../../sql/07_make_it_faster.sql)
+  - [Task 08 — Sort Spill](../../sql/08_sort_spill.sql)
+  - [Task 09 — One of Each](../../sql/09_one_of_each.sql)
+  - [Task 11 — End of Semester](../../sql/11_end_of_semester.sql)
+  - [Task 12 — Auditors](../../sql/12_auditors.sql)
+  - [Task 13 — Website Sync](../../sql/13_website_sync.sql)
+- [Execution Plan Screenshots (`screenshots/`)](../../screenshots)
+  - [Task 06 Screenshots](../../screenshots/task06)
+  - [Task 07 Screenshots](../../screenshots/task07)
+  - [Task 08 Screenshots](../../screenshots/task08)
+  - [Task 09 Screenshots](../../screenshots/task09)
